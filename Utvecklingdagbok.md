@@ -13,3 +13,11 @@ Jag har gjort en skiss i Photoshop och ett ER-diagram. Jag har fixat materialize
 Det var ganska svårt att göra ett ER-diagram, eftersom jag inte riktigt kom ihåg hur det skulle se ut och vad man skulle ta med. Materialize fungerade inte riktigt i början, men det tog inte så lång tid att fixa.
 ## Vad ska jag göra nästa gång?
 Nästa gång ska jag göra register och login-systemet.
+
+# 2018-04-12
+## Vad har jag gjort?
+Jag har gjort klart login-systemet, nu kan man logga in, skapa ett konto och logga ut. Jag fixade även lite i Materialize css.
+## Vad var svårt?
+Det var länge sedan jag gjorde ett login-system så det var mycket man glömde, t.ex. använda bcrypt. Det tog även lite tid att fixa olika "gränser", så att användaren inte kan skapa konton utan lösenord eller med samma användarnamn som någon annan.
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag lägga till produkter, lista upp dem och ifall jag hinner göra så att man kan lägga in dem i sin kundvagn.
