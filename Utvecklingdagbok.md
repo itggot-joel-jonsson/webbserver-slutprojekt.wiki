@@ -34,6 +34,6 @@ Nästa gång ska jag fixa så man kan lägga till saker i sin wishlist (endast f
 ## Vad har jag gjort?
 Jag har lagt till wishlist, gjort så man kan ta bort saker från wishlisten och kundvagnen. Jag har också ändrat lite i cssen.
 ## Vad var svårt?
-Det var lite klurigt att komma på hur man tar bort saker ur kundvagnen eftersom att man kan ha flera av samma produkt, så jag var tvungen att vara försiktig så att inte alla produkterna försvann. Jag löste det genom att ta bort den första av samma produkt. Detta gjorde så att när man klickade på "Ta bort" så kunde en annan produkt (men av samma typ) försvinna, det löste jag genom sortera kundvagnen så nu ser man inte vilken av produkterna som försvinner, man ser bara att det är rätt typ av produkt som försvinner.
+Det var lite klurigt att komma på hur man tar bort saker ur kundvagnen eftersom att man kan ha flera av samma produkt, så jag var tvungen att vara försiktig så att inte alla produkterna försvann. Jag löste det genom att ta bort den första av samma produkt. Detta gjorde så att när man klickade på "Ta bort" så kunde en annan produkt (men av samma typ) försvinna, det löste jag genom sortera kundvagnen. Så nu ser man inte vilken av produkterna som försvinner, man ser bara att det är rätt typ av produkt som försvinner.
 ## Vad ska jag göra nästa gång?
 Nu är jag nästan klar. Nästa gång så ska jag göra sidan säkrare, kolla ifall jag glömt något för A och fixa ER-diagram och annat i dokumentet.
