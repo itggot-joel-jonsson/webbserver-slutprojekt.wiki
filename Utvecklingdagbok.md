@@ -29,3 +29,11 @@ Jag har listat upp produkterna och gjort så att man kan lägga till dem i kundv
 Det var jobbigt att använda sessions. Jag ville göra en session som var en tom lista, men det gick inte att ha det i början av koden (utanför alla gets och posts). Istället så fick jag sätta in en if-sats på alla get, där kollade den ifall sessionen var nil och ifall den var det så gjorde den sessionen till en tom lista. Detta gjorde jag på alla gets eftersom jag inte vet vilken sida användaren går in på först, de har kanske "/items" på favoriter. Det var också lite jobbigt att använda db.execute flera gånger på samma get/post, typ först hitta ett id, sen ett item osv.
 ## Vad ska jag göra nästa gång?
 Nästa gång ska jag fixa så man kan lägga till saker i sin wishlist (endast för de som är inloggade), det borde inte bli så svårt eftersom det ungefär är samma sak som kundvagnen. Jag ska också fixa lite mer i kundvagnen, t.ex. priset för allt.
+
+# 2018-04-26
+## Vad har jag gjort?
+Jag har lagt till wishlist, gjort så man kan ta bort saker från wishlisten och kundvagnen. Jag har också ändrat lite i cssen.
+## Vad var svårt?
+Det var lite klurigt att komma på hur man tar bort saker ur kundvagnen eftersom att man kan ha flera av samma produkt, så jag var tvungen att vara försiktig så att inte alla produkterna försvann. Jag löste det genom att ta bort den första av samma produkt. Detta gjorde så att när man klickade på "Ta bort" så kunde en annan produkt (men av samma typ) försvinna, det löste jag genom sortera kundvagnen så nu ser man inte vilken av produkterna som försvinner, man ser bara att det är rätt typ av produkt som försvinner.
+## Vad ska jag göra nästa gång?
+Nu är jag nästan klar. Nästa gång så ska jag göra sidan säkrare, kolla ifall jag glömt något för A och fixa ER-diagram och annat i dokumentet.
