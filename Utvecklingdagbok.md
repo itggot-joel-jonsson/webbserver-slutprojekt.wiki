@@ -37,3 +37,11 @@ Jag har lagt till wishlist, gjort så man kan ta bort saker från wishlisten och
 Det var lite klurigt att komma på hur man tar bort saker ur kundvagnen eftersom att man kan ha flera av samma produkt, så jag var tvungen att vara försiktig så att inte alla produkterna försvann. Jag löste det genom att ta bort den första av samma produkt. Detta gjorde så att när man klickade på "Ta bort" så kunde en annan produkt (men av samma typ) försvinna, det löste jag genom sortera kundvagnen. Så nu ser man inte vilken av produkterna som försvinner, man ser bara att det är rätt typ av produkt som försvinner.
 ## Vad ska jag göra nästa gång?
 Nu är jag nästan klar. Nästa gång så ska jag göra sidan säkrare, kolla ifall jag glömt något för A och fixa ER-diagram och annat i dokumentet.
+
+# 2018-05-03
+## Vad har jag gjort?
+Jag har arbetat mot sql-injection. Jag fixade ett nytt ER-diagram som har wishlist och så skrev jag om fil och mappstrukturen.
+## Vad var svårt?
+Det var inte så jättemycket arbeta med själva webbsidan idag, men jag tycker att det var svårt att skriva om filerna och mappstrukturen. Detta var svårt eftersom jag inte är säker på att jag fick med allt som de gör. 
+## Vad kunde jag gjort bättre?
+Jag hann inte lägga till någon slags sökning i sidan, jag ville att man skulle kunna bläddra bland gula kläder eller bara kolla på byxor som kostar mer än 5000kr. Jag har lagt in pris, färg och kategori i databasen men jag hann inte lägga till en användning för dem. Jag hade även tänkt ha med recensioner i början, men det hann jag inte lägga till. Jag är inte helt nöjd med mapp- och filstruktursbeskrivningen.
